@@ -1,0 +1,108 @@
+/* Write your code here. */
+* {
+  padding: 0;
+  margin: 0;
+}
+.bg-container {
+  background: linear-gradient(to right, #1d976c, #93f9b9);
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+.card {
+  width: 50%;
+  height: 50%;
+  padding: 20px;
+  font-family: 'Roboto';
+  margin-top: 100px;
+}
+.main-heading {
+  color: #ffffff;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+p {
+  color: #ffffff;
+  margin-top: 20px;
+}
+input {
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  width: 100%;
+  color: #ffffff;
+  outline: none;
+  height: 30px;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+.count {
+  color: #1d976c;
+  background-color: #ffffff;
+  display: inline-block;
+  width: auto;
+  height: 55px;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+img {
+  width: 50%;
+  height: 50%;
+  margin: 20px;
+}
+
+/* extra small */
+
+@media (max-width: 991px) {
+  .block1 {
+    order: 2;
+  }
+  .block2 {
+    order: 1;
+  }
+  .bg-container {
+    flex-direction: column;
+    height: auto;
+    margin: 0;
+    padding: 0;
+  }
+  .card {
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+  }
+  img {
+    width: 80%;
+    margin: 0 auto;
+  }
+  input {
+    width: 90%;
+  }
+  .main-heading {
+    font-size: 30px;
+  }
+}
+
+/* small*/
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .main-heading {
+    font-size: 30px;
+  }
+  img {
+    height: 300px;
+  }
+}
+/* medium */
+@media (min-width: 768px) and (max-width: 991px) {
+  img {
+    height: 400px;
+  }
+  input {
+    width: 50%;
+  }
+}
