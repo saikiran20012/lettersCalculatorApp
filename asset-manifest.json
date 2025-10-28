@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/lettersCalculatorApp/static/css/main.915b08ad.chunk.css",
+    "main.js": "/lettersCalculatorApp/static/js/main.74ad3e89.chunk.js",
+    "main.js.map": "/lettersCalculatorApp/static/js/main.74ad3e89.chunk.js.map",
+    "runtime-main.js": "/lettersCalculatorApp/static/js/runtime-main.3ec85bbb.js",
+    "runtime-main.js.map": "/lettersCalculatorApp/static/js/runtime-main.3ec85bbb.js.map",
+    "static/js/2.c71827c6.chunk.js": "/lettersCalculatorApp/static/js/2.c71827c6.chunk.js",
+    "static/js/2.c71827c6.chunk.js.map": "/lettersCalculatorApp/static/js/2.c71827c6.chunk.js.map",
+    "index.html": "/lettersCalculatorApp/index.html",
+    "static/css/main.915b08ad.chunk.css.map": "/lettersCalculatorApp/static/css/main.915b08ad.chunk.css.map",
+    "static/js/2.c71827c6.chunk.js.LICENSE.txt": "/lettersCalculatorApp/static/js/2.c71827c6.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.3ec85bbb.js",
+    "static/js/2.c71827c6.chunk.js",
+    "static/css/main.915b08ad.chunk.css",
+    "static/js/main.74ad3e89.chunk.js"
+  ]
+}
